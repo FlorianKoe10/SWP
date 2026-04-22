@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/aufgabeStyle.css">
+    <title>Liste</title>
+</head>
+
+
+
+<body>
+    
+    <h1>Liste</h1>
+
+    <input type="text" id="eingabe" placeholder="Enter a number">
+    <select id="operation">
+        <option value="hinzufügen">Hinzufügen</option>
+        <option value="löschen">Löschen</option>
+        <option value="ersetzen">Ersetzen</option>
+    </select>
+
+    <button onclick="bestaetigen()">Bestätigen</button>
+
+    <div id="liste"></div>
+
+    <script>
+        let werte = [];
+
+        function bestaetigen() {
+            let eingabe = document.getElementById("eingabe").value;
+            let operation = document.getElementById("operation").value;
+
+            switch (operation) {
+                case "hinzufügen":
+                    werte.push(eingabe);
+                    break;
+
+                case "löschen":
+                    werte.pop(werte.length - 1);
+                    break;
+
+                case "ersetzen":
+                    werte[werte.length - 1] = eingabe;
+                    break;
+            }
+
+            listeAktualisieren();
+        }
+
+        function listeAktualisieren() {
+            let listeDiv = document.getElementById("liste");
+            listeDiv.innerHTML = "";
+
+            for (let i = 0; i < werte.length; i++) {
+                listeDiv.innerHTML += werte[i] + "<br>";
+            }
+        }
+    </script>
+</body>
+
+</html>
