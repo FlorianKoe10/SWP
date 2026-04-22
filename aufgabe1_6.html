@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="zid"></div>
+    <script>
+        const container = document.getElementById("zid");
+    
+        for (let i = 7; i < 46; i++) {
+            container.innerHTML += i+"<br>";
+        }
+
+        for (let i2 = 9; i2 < 100; i2++) {
+            container.innerHTML += i2+"<br>";
+        }
+
+        for (let i3 = 10; i3 > -1; i3--) {
+            container.innerHTML += i3 +"<br>";
+        }
+
+        for (let i4 = 1234; i4 > 1206; i4--) {
+            container.innerHTML += i4 +"<br>";
+        }
+        
+        for (let i5 = 0; i5 <9; i5++) {
+            container.innerHTML += "Florian<br>";
+        }
+
+        for (let i6 = 0; i6 < 11; i6++) {
+            container.innerHTML += i6+"<br>";
+        if (i6 == 10) {
+            container.innerHTML += "Florian<br>";
+        }
+        }
+        for (let i7 = 10; i7 > -1; i7--) {
+            container.innerHTML += i7 +"<br>";
+        }
+
+
+        let x= 34;
+        x=Math.floor(Math.random()*100);
+        if (x<20) {
+            container.innerHTML += "Mini<br>";
+        }
+        if (x>20 && x<50) {
+            container.innerHTML += "Medium<br>";
+        }
+        if (x>50) {
+            container.innerHTML += "Maxi<br>";
+        }        
+        
+        let x2 = 300;
+        x2=Math.floor(Math.random()*100);
+        if (x2<=7) {
+            container.innerHTML += "Mini<br>";
+        }
+        if (x2>7 && x2<90) {
+            container.innerHTML += "Medium<br>";
+        }
+        if (x2>90) {
+            container.innerHTML += "Maxi<br>";
+        }
+    </script>
+</body>
+</html>

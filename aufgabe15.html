@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="ausgabe"></div>
+    <script>
+        let ausgabe = document.getElementById("ausgabe");
+
+        ausgabe.innerHTML += "Ausgabe<br>";
+
+        let mstring = "Hallo Welt";
+        ausgabe.innerHTML += "<br>Laenge von " + mstring + " ist: " + mstring.length;
+        ausgabe.innerHTML += "<br>Zeichen an Position 0: " + mstring.charAt(0);
+
+        let suchstring = "l";
+        let anzahl = 0;
+        for (let i = 0; i < mstring.length; i++) {
+            if (mstring.charAt(i) === suchstring) {
+                anzahl++;
+            }
+        }
+        ausgabe.innerHTML += "<br>Anzal L im String: " + anzahl;
+
+        //Suche nach Text im Text
+        ausgabe.innerHTML += "<br>An welcher Position:" + mstring.indexOf("Welt");
+
+        //Verbinden von Strings
+        ausgabe.innerHTML += "<br>" + mstring.concat("xx yy zz").concat("xx yy").concat("xx");
+
+        //ersetzen von Text
+        ausgabe.innerHTML += "<br>" + mstring.replace("Welt", "MARCEL");
+
+        //woerter zaehlen im String
+        let woerterarray = mstring.split(" ");
+        ausgabe.innerHTML += "<br>Anzahl Woerter: " + woerterarray.length;
+        let zeichenanzahl = 0;
+        for (let i = 0; i < woerterarray.length; i++) {
+
+            ausgabe.innerHTML += "<br>Zeichen: " + woerterarray[i].length;
+        }
+        ausgabe.innerHTML += "<br>" + mstring.substring(1, 2);
+
+    </script>
+</body>
+
+</html>
